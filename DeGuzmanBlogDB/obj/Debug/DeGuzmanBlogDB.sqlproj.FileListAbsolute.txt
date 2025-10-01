@@ -1,0 +1,10 @@
+C:\Users\USER\source\repos\DeGuzmanLE2\DeGuzmanBlogDB\bin\Debug\DeGuzmanBlogDB.dacpac
+C:\Users\USER\source\repos\DeGuzmanLE2\DeGuzmanBlogDB\bin\Debug\DeGuzmanBlogDB.dll
+C:\Users\USER\source\repos\DeGuzmanLE2\DeGuzmanBlogDB\bin\Debug\DeGuzmanBlogDB.pdb
+C:\Users\USER\source\repos\DeGuzmanLE2\DeGuzmanBlogDB\obj\Debug\DeGuzmanBlogDB.sqlproj.AssemblyReference.cache
+C:\Users\USER\source\repos\DeGuzmanLE2\DeGuzmanBlogDB\obj\Debug\Model.xml
+C:\Users\USER\source\repos\DeGuzmanLE2\DeGuzmanBlogDB\obj\Debug\refactor.xml
+C:\Users\USER\source\repos\DeGuzmanLE2\DeGuzmanBlogDB\obj\Debug\postdeploy.sql
+C:\Users\USER\source\repos\DeGuzmanLE2\DeGuzmanBlogDB\obj\Debug\predeploy.sql
+C:\Users\USER\source\repos\DeGuzmanLE2\DeGuzmanBlogDB\obj\Debug\DeGuzmanBlogDB.dll
+C:\Users\USER\source\repos\DeGuzmanLE2\DeGuzmanBlogDB\obj\Debug\DeGuzmanBlogDB.pdb

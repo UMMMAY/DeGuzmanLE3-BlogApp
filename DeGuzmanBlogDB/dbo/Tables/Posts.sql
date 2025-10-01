@@ -1,0 +1,7 @@
+﻿CREATE TABLE [dbo].[Posts] (
+    [Id] INT IDENTITY(1,1) NOT NULL PRIMARY KEY,
+    [Title] NVARCHAR(200) NOT NULL,
+    [Body] NVARCHAR(MAX) NOT NULL,
+    [AuthorId] INT NOT NULL,
+    [DateCreated] DATETIME NOT NULL DEFAULT GETDATE()
+);
